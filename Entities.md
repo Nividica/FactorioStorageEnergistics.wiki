@@ -17,5 +17,5 @@
 ![](https://github.com/Nividica/FactorioStorageEnergistics/blob/master/Graphics/Entity/SE_ProviderChest.png) Storage Network Provider Interface
 * Requests items from the storage network, and passively provides them to the logistics network.
 
-![](https://github.com/Nividica/FactorioStorageEnergistics/blob/master/Graphics/Entity/SE_RequesterChest.png) Storage Network Requester Chest
+![](https://github.com/Nividica/FactorioStorageEnergistics/blob/master/Graphics/Entity/SE_RequesterChest.png) Storage Network Requester Interface
 * Requests items from the logistics network, and passively provides them to the storage network.
