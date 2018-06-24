@@ -6,3 +6,7 @@ When an item is pushed, the network will locate an available storage chest and d
 
 ### Power Sharing / Network Bridging
 When a transfer request is initiated from a node, its network will be asked to provide power for that request. If the network can not provide all of the required power any remaining power is requested from a bridged network. This will continue until all bridged networks have been searched.
+
+### Power Calculation
+The amount of power required to move items from point to point depends on the number of items being moved as well as the distance those items will travel. Distance is calculated by the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) between chunks.
+Both power-per-item and power-per-chunk are configurable.
