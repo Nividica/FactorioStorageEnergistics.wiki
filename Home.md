@@ -4,7 +4,7 @@
 ## About
 Storage Energistics(SE) adds new item storage and transportation mechanics which utilize the circuit network as a delivery medium.
 
-Items are moved directly between connected nodes(chests), expending power in the process. Transportation is not limited by distance, however larger distances require increasing power.
+Items are moved directly between connected nodes(chests), expending power in the process. Transportation is not limited by distance, however larger distances require [increasing power](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Behaviors#power-calculation).
 
 Network Power requires conditioning and is not pulled directly from the electricity grid. [Energy buffers](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#energy-buffer) must be placed and connected to the circuit network to provide the required power.
 
