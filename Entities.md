@@ -1,7 +1,7 @@
 
 ### Network Controller
 ![](https://github.com/Nividica/FactorioStorageEnergistics/blob/master/Graphics/Icons/SE_Controller.png) Coordinates communication between storage network devices via the circuit network.
-When connected to both a red and green network, power requests from one can be satisfied by the other.
+When connected to both a red and green network, power requests from one can be [satisfied by the other](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Behaviors#power-sharing--network-bridging).
 
 ***
 
