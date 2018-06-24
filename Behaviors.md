@@ -10,3 +10,8 @@ When a transfer request is initiated from a node, its network will be asked to p
 ### Power Calculation
 The amount of power required to move items from point to point depends on the number of items being moved as well as the distance those items will travel. Distance is calculated by the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) between chunks.
 Both power-per-item and power-per-chunk are configurable.
+
+### Copy/Paste
+Settings can be copy/pasted to set the filters of an [Interface](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#network-interface), or the readonly state of [storage chests](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#storage-chests)
+
+Copying from an assembly machine will set the exact recipe amounts.
