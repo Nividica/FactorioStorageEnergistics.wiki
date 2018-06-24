@@ -14,7 +14,9 @@ Devices can be connected to both a red and green network. This allows that devic
 
 Items can be provided to, or requested from, the logistics network via purpose-made [chests](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#provider-interface).
 
-## Modifications
+## Sections
 [Items](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Items)
 
 [Entities](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities)
+
+[Behaviors](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Behaviors)
