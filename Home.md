@@ -20,3 +20,6 @@ Items can be provided to, or requested from, the logistics network via purpose-m
 [Entities](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities)
 
 [Behaviors](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Behaviors)
+
+## Hotkeys
+N: Show/Hide the storage network overview window.
