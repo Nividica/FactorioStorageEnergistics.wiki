@@ -1,5 +1,5 @@
 # Storage Energistics, A Factorio Mod
-##### Digitally store and transfer items via the circuit network!
+##### Digitally transfer items via the circuit network!
 ![](https://i.imgur.com/CLhfsdH.png)
 ## About
 Storage Energistics(SE) adds new item storage and transportation mechanics which utilize the circuit network as a delivery medium.
