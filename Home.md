@@ -5,6 +5,6 @@
 
 Storage Energistics(SE) adds new item storage and transportation methods which utilize the circuit network.
 
-## Items:
+[Items](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Items)
 
-## Entities:
+[Entities](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities)
