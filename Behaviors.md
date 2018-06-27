@@ -10,10 +10,16 @@ When a transfer request is initiated from a node, its network will be asked to p
 ### Power Calculation
 The amount of power required to move items from point to point depends on the number of items being moved as well as the distance those items will travel. Distance is calculated by the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) between chunks. There is no distance cost when the source and destination are in the same, or neighboring chunks.
 
-Required Power: `( ItemCount * PowerPerItem ) + ( Distance(Source,Destination) * PowerPerChunk )`
+Required Power: 
+```
+ DistanceX  = Abs(Source.X - Dest.X)
+ DistanceY  = Abs(Source.Y - Dest.Y)
+ Neighbor   = DistanceX <= 1 and DistanceY <= 1
+ ChunkPower =  if Neighbor then 0 else ((DistanceX + DistanceY) * PowerPerChunk)
+ ItemPower  = ItemCount * PowerPerItem
 
-Distance: `Max( Abs(S.X - D.X)-1 ,0) + Max( Abs(S.Y - D.Y)-1, 0)`
-
+ RequiredPower = ItemPower + ChunkPower
+```
 
 
 Both power-per-item and power-per-chunk are configurable.
