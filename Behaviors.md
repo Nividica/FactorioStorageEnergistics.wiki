@@ -8,7 +8,14 @@ When an item is pushed, the network will locate an available storage chest and d
 When a transfer request is initiated from a node, its network will be asked to provide power for that request. If the network can not provide all of the required power any remaining power is requested from a bridged network. This will continue until all bridged networks have been searched.
 
 ### Power Calculation
-The amount of power required to move items from point to point depends on the number of items being moved as well as the distance those items will travel. Distance is calculated by the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) between chunks.
+The amount of power required to move items from point to point depends on the number of items being moved as well as the distance those items will travel. Distance is calculated by the [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry) between chunks. There is no distance cost when the source and destination are in the same, or neighboring chunks.
+
+Required Power: `( ItemCount * PowerPerItem ) + ( Distance(Source,Destination) * PowerPerChunk )`
+
+Distance: `Max( Abs(S.X - D.X)-1 ,0) + Max( Abs(S.Y - D.Y)-1, 0)`
+
+
+
 Both power-per-item and power-per-chunk are configurable.
 
 ### Copy/Paste
