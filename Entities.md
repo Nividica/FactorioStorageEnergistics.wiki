@@ -18,7 +18,7 @@ When in range of the electric grid, charges until full. When any device requests
 
 Exposes its contents to the network, and receives items pushed into network. Can be marked as read-only which prevents the network from storing new items in the chest.
 
-Read-only mode can be used to store the products of an assembler, without worrying about the chest being used to store random items.
+Read-only mode can be used to provide items to the network, but the network can not add new items to the storage chest. This is useful when you want to store the result of an assembler, but do not want that item filling up your storage.
 
 ***
 
